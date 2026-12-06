@@ -30,6 +30,8 @@ A curated list of open source, multiplatform and self hosted communication tools
 
 * [Franz](https://github.com/meetfranz/franz) - Franz is a free messaging app for services like WhatsApp, Slack, Messenger and many more.
 
+* [Messenfeur](https://github.com/jean-voila/Messenfeur) - Android messaging client for Instagram DMs, Signal, WhatsApp, Telegram, Messenger and SMS in one inbox.
+
 * [Revolt](https://github.com/revoltchat) - Revolt is an open source user-first chat platform.
 
 * [OpenPaw](https://github.com/daxaur/openpaw) - Open-source AI-powered CLI that connects to Slack, Discord, Email, iMessage, WhatsApp, and Telegram from a single interface. Run via `npx pawmode`.
