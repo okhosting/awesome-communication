@@ -109,7 +109,6 @@ A curated list of open source, multiplatform and self hosted communication tools
 
 * [GhostChat](https://ghostchat.dev) - ~10KB privacy-first open source live chat widget. Zero cookies, zero tracking. Includes Bot Agent API to connect any LLM (Ollama, Claude, GPT, Gemini) via webhook.
 
-
 * [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian open-source (MIT) rule-based chatbot with no AI/LLM: native Android app (Java) plus website at https://yoio.is-a.software, learns from conversation and searches public sources to answer. Optional username/magic-link login (magic link via Clerk), no ads; APKs in GitHub releases.
 
 ## Contributions welcome
