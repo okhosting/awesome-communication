@@ -50,6 +50,8 @@ A curated list of open source, multiplatform and self hosted communication tools
 
 * [pqp](https://github.com/rafaelcg/pqp) - AGPL-3.0 Discord-style chat with voice and text channels, screen sharing with audio and watch parties. Web, desktop, Android and iOS clients, in beta. Use it hosted at pqp.gg or self-host it (needs your own Clerk instance and Postgres).
   
+* [Switchboard](https://useswitchboard.chat) - Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
+
 ## Chat bots
 * [Rasa](https://rasa.com/) - Rasa Open Source is a machine learning framework to automate text- and voice-based assistants.
 
