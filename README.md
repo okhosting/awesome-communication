@@ -52,6 +52,8 @@ A curated list of open source, multiplatform and self hosted communication tools
   
 * [Switchboard](https://useswitchboard.chat) - Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
 
+* [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat platform (desktop, mobile, web, self-hostable on Cloudflare Workers) with unlimited channels, DMs, zero per-seat fees, and optional local coding agent collaboration ([GitHub](https://github.com/alookai/alook)).
+
 ## Chat bots
 * [Rasa](https://rasa.com/) - Rasa Open Source is a machine learning framework to automate text- and voice-based assistants.
 
