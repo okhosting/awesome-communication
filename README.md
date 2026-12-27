@@ -54,6 +54,8 @@ A curated list of open source, multiplatform and self hosted communication tools
 
 * [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat platform (desktop, mobile, web, self-hostable on Cloudflare Workers) with unlimited channels, DMs, zero per-seat fees, and optional local coding agent collaboration ([GitHub](https://github.com/alookai/alook)).
 
+* [Ephemeral Chat](https://ephemeral.nexuslink.gg/) - Zero-account, zero-disk single-file WebRTC browser chat running in volatile RAM with WebCrypto X25519 key exchange, AES-256-GCM message encryption, copy-paste invite/reply codes, and voice safety-number verification. Requires a Chromium-based browser; no independent security audit yet ([GitHub](https://github.com/nexuslinkproductions/ephemeral-chat), [overview](https://nexuslink.gg/projects/ephemeral-chat/)).
+
 ## Chat bots
 * [Rasa](https://rasa.com/) - Rasa Open Source is a machine learning framework to automate text- and voice-based assistants.
 
