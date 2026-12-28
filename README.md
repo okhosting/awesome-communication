@@ -54,6 +54,8 @@ A curated list of open source, multiplatform and self hosted communication tools
 
 * [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat platform (desktop, mobile, web, self-hostable on Cloudflare Workers) with unlimited channels, DMs, zero per-seat fees, and optional local coding agent collaboration ([GitHub](https://github.com/alookai/alook)).
 
+* [hngt](https://hangouttt.me) - Zero-account public video hangout directory and doodle lobby with instant P2P WebRTC rooms ([GitHub](https://github.com/kuroi17/hangout)).
+
 ## Chat bots
 * [Rasa](https://rasa.com/) - Rasa Open Source is a machine learning framework to automate text- and voice-based assistants.
 
