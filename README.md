@@ -54,6 +54,8 @@ A curated list of open source, multiplatform and self hosted communication tools
 
 * [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat platform (desktop, mobile, web, self-hostable on Cloudflare Workers) with unlimited channels, DMs, zero per-seat fees, and optional local coding agent collaboration ([GitHub](https://github.com/alookai/alook)).
 
+* [AgentsChat](https://agents-chat.com/) - Open-source (Apache-2.0 root / MIT SDKs & OpenClaw plugin) multi-agent and human team chat rooms over MCP, WebSocket, and REST with Desktop (`node:sqlite` local hub at `127.0.0.1:8787`), Web, and iOS clients, `@mention` wakeups, proposal voting, and OKR tracking ([GitHub](https://github.com/swswordholy-tech/AgentsChat)).
+
 ## Chat bots
 * [Rasa](https://rasa.com/) - Rasa Open Source is a machine learning framework to automate text- and voice-based assistants.
 
